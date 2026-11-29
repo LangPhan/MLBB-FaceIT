@@ -1,0 +1,6 @@
+{
+  "name": "Head to Glory — MLBB Esports Platform",
+  "description": "High-contrast dark-mode esports tournament homepage for Head to Glory (headtoglory.com), featuring live Mobile Legends: Bang Bang brackets, squad registration, match center, rankings, and LFT board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
